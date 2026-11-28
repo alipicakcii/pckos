@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) PCK
-#include <user/io/serial_dev.hh>
+#include <user/device/serial_dev.hh>
 #include <user/syscall/call.hh>
 
 namespace user::io::serialdev

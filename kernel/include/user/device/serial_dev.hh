@@ -5,7 +5,7 @@
 
 #include <user/syscall/call.hh>
 
-namespace user::io::serialdev
+namespace user::dev
 {
    
 

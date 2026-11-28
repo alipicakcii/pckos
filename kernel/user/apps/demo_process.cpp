@@ -6,7 +6,7 @@
 #include <user/lib/rnd.hh>
 #include <user/system/info.hh>
 #include <user/task/process.hh>
-#include <user/io/serial_dev.hh>
+#include <user/device/serial_dev.hh>
 #include <user/device/audio.hh>
 
 
@@ -31,11 +31,6 @@ extern "C" [[noreturn]]
 __attribute__((section(".text._start"))) void _start()
 {
    
-
-    print("start\n");
-    user::io::serialdev::write("merhaba serial port");
- 
-    print("end\n");
 
     user::exit(0);
 }
